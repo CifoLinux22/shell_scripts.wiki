@@ -6,4 +6,4 @@ Welcome to the shell_scripts wiki!
 
 ## [control.sh](https://github.com/CifoLinux22/shell_scripts/wiki/control.sh)
 
-## [statusSys.sh](https://github.com/CifoLinux22/shell_scripts/wiki/statusSys.sh/_edit)
+## [statusSys.sh](https://github.com/CifoLinux22/shell_scripts/wiki/statusSys.sh)
