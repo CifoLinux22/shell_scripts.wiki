@@ -4,6 +4,6 @@ Welcome to the shell_scripts wiki!
 
 ## limit.sh
 
-## control.sh
+## [control.sh](https://github.com/CifoLinux22/shell_scripts/wiki/control.sh)
 
 ## statusSys.sh
