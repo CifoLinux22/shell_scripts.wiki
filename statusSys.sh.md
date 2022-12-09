@@ -1,1 +1,1 @@
-# [statusSys.sh](https://github.com/CifoLinux22/shell_scripts/wiki/Home/_edit)
+# [statusSys.sh](https://github.com/CifoLinux22/shell_scripts/wiki/Home)
