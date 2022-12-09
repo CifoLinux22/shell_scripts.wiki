@@ -8,8 +8,11 @@ finalment, mostri per pantalla la informació relacionada amb el volum ja muntat
 Informació relacionada).  
 
 findmnt -lo source,target,fstype,label,options,used -t ext4 > /Users/alpicany/logs/mount.log. 
+
 df | awk '{print $9}' | grep -Ex "/Volumes/myvolume". 
+
 df | awk '{print $9}' | grep -Ex "/Users/alpicany". 
+
 
 lsblk -f  #In linux llista el UUID (Nom del volum) del volums montats. 
 
