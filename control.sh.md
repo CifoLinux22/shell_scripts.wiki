@@ -14,7 +14,7 @@ Implementar un Shell script (control.sh) que detecti el moment en que es munta e
 
 * lsblk -f  #In linux llista el UUID (Nom del volum) del volums montats. 
 
-* sudo tune2fs -l /dev/sda2 | greep "Last mount time"
+* sudo tune2fs -l /dev/sda2 | grep "Last mount time"
 
 LOCALMOUNTPOINT="/folder/share". 
 
